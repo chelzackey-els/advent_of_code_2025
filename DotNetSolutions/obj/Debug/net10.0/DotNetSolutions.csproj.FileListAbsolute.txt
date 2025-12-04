@@ -1,0 +1,15 @@
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/bin/Debug/net10.0/DotNetSolutions
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/bin/Debug/net10.0/DotNetSolutions.deps.json
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/bin/Debug/net10.0/DotNetSolutions.runtimeconfig.json
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/bin/Debug/net10.0/DotNetSolutions.dll
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/bin/Debug/net10.0/DotNetSolutions.pdb
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.AssemblyInfoInputs.cache
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.AssemblyInfo.cs
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.csproj.CoreCompileInputs.cache
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.sourcelink.json
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.dll
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/refint/DotNetSolutions.dll
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.pdb
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/DotNetSolutions.genruntimeconfig.cache
+/Users/zackeyc/dev/advent_of_code/DotNetSolutions/obj/Debug/net10.0/ref/DotNetSolutions.dll
